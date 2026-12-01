@@ -1,0 +1,54 @@
+C:\Users\Student\source\repos\GameApp1\GameApp1\bin\Debug\net8.0-windows\GameApp1.exe
+C:\Users\Student\source\repos\GameApp1\GameApp1\bin\Debug\net8.0-windows\GameApp1.deps.json
+C:\Users\Student\source\repos\GameApp1\GameApp1\bin\Debug\net8.0-windows\GameApp1.runtimeconfig.json
+C:\Users\Student\source\repos\GameApp1\GameApp1\bin\Debug\net8.0-windows\GameApp1.dll
+C:\Users\Student\source\repos\GameApp1\GameApp1\bin\Debug\net8.0-windows\GameApp1.pdb
+C:\Users\Student\source\repos\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.Form1.resources
+C:\Users\Student\source\repos\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.csproj.GenerateResource.cache
+C:\Users\Student\source\repos\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.AssemblyInfo.cs
+C:\Users\Student\source\repos\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.dll
+C:\Users\Student\source\repos\GameApp1\GameApp1\obj\Debug\net8.0-windows\refint\GameApp1.dll
+C:\Users\Student\source\repos\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.pdb
+C:\Users\Student\source\repos\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.genruntimeconfig.cache
+C:\Users\Student\source\repos\GameApp1\GameApp1\obj\Debug\net8.0-windows\ref\GameApp1.dll
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\bin\Debug\net8.0-windows\GameApp1.exe
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\bin\Debug\net8.0-windows\GameApp1.deps.json
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\bin\Debug\net8.0-windows\GameApp1.runtimeconfig.json
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\bin\Debug\net8.0-windows\GameApp1.dll
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\bin\Debug\net8.0-windows\GameApp1.pdb
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.Form1.resources
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.Form2.resources
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.csproj.GenerateResource.cache
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.AssemblyInfoInputs.cache
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.AssemblyInfo.cs
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.csproj.CoreCompileInputs.cache
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.dll
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\obj\Debug\net8.0-windows\refint\GameApp1.dll
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.pdb
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.genruntimeconfig.cache
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\obj\Debug\net8.0-windows\ref\GameApp1.dll
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.Properties.Resources.resources
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.csproj.Up2Date
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\GameApp1\bin\Debug\net8.0-windows\GameApp1.exe
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\GameApp1\bin\Debug\net8.0-windows\GameApp1.deps.json
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\GameApp1\bin\Debug\net8.0-windows\GameApp1.runtimeconfig.json
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\GameApp1\bin\Debug\net8.0-windows\GameApp1.dll
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\GameApp1\bin\Debug\net8.0-windows\GameApp1.pdb
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.Form1.resources
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.Form2.resources
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.Properties.Resources.resources
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.csproj.GenerateResource.cache
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.AssemblyInfoInputs.cache
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.AssemblyInfo.cs
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.csproj.CoreCompileInputs.cache
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.dll
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\GameApp1\obj\Debug\net8.0-windows\refint\GameApp1.dll
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.pdb
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.genruntimeconfig.cache
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\GameApp1\obj\Debug\net8.0-windows\ref\GameApp1.dll
+D:\Tower Defense SPBI vs VIBCODERS\код\GameApp1\GameApp1\GameApp1\obj\Debug\net8.0-windows\GameApp1.csproj.Up2Date
